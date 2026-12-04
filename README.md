@@ -22,7 +22,7 @@ Projeto de banco de dados relacional desenvolvido para gerenciar as operações 
 
 ## 🏢 Sobre o Negócio
 
-Pequenas oficinas mecânicas que controlam atendimentos em cadernos ou planilhas soltas sofrem com perda de histórico dos veículos, cadastros duplicados, falhas no controle de peças/serviços e ausência de restrições sobre quem pode alterar ou apagar dados.
+Pequenas oficinas mecânicas que controlam atendimentos em cadernos ou planilhas soltas sofrendo com perda de histórico dos veículos, cadastros duplicados, falhas no controle de peças/serviços e ausência de restrições sobre quem pode alterar ou apagar dados.
 
 O banco **`GerAutoTech`** centraliza os cadastros essenciais da oficina para responder perguntas práticas do dia a dia:
 - Qual é o faturamento por período?
@@ -158,13 +158,12 @@ Todos os perfis foram validados na prática com operações de `SELECT`, `INSERT
 
 - **TiDB Cloud (nuvem):** hospedagem e execução do banco de dados compatível com MySQL em ambiente de nuvem.
 - **MySQL / SQL:** criação da estrutura do banco (`GerAutoTech`), chaves, restrições, usuários e permissões (`GRANT`).
-- **Cliente SQL:** execução do script `Ger-auto-1.sql` e validação dos cenários de teste por conta de usuário.
 
 ---
 
 ## 🚀 Como Executar
 
 1. Crie uma instância no **TiDB Cloud** (ou utilize um servidor **MySQL** local).
-2. Execute o script `Ger-auto-1.sql` para criar o banco `GerAutoTech`, as 4 tabelas, os usuários e as permissões.
+2. Execute o script `Ger-auto.sql` para criar o banco `GerAutoTech`, as 4 tabelas, os usuários e as permissões.
    > ⚠️ **Segurança:** antes de subir o script para um repositório público no GitHub, substitua senhas reais e prefixos de cluster por valores genéricos de exemplo.
 3. Conecte-se com cada usuário (`atendente`, `mecanico`, `contador` e `gerente`) e rode os testes de `SELECT`, `INSERT`, `UPDATE` e `DELETE` para validar o controle de acesso.
