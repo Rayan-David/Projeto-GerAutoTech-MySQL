@@ -22,7 +22,7 @@ Projeto de banco de dados relacional desenvolvido para gerenciar as operações 
 
 ## 🏢 Sobre o Negócio
 
-Pequenas oficinas mecânicas que controlam atendimentos em cadernos ou planilhas soltas sofrendo com perda de histórico dos veículos, cadastros duplicados, falhas no controle de peças/serviços e ausência de restrições sobre quem pode alterar ou apagar dados.
+Pequenas oficinas mecânicas que controlam atendimentos em cadernos ou planilhas soltas sofrem perda de histórico dos veículos, cadastros duplicados, falhas no controle de peças/serviços e ausência de restrições sobre quem pode alterar ou apagar dados.
 
 O banco **`GerAutoTech`** centraliza os cadastros essenciais da oficina para responder perguntas práticas do dia a dia:
 - Qual é o faturamento por período?
