@@ -122,8 +122,6 @@ O modelo lógico é composto por **4 tabelas principais**, ligadas por **chaves 
 
 * `Servicos_pecas (1)` $\longrightarrow$ `(N) Atendimentos` via `Atendimentos.id_item`
 
-> **Observação técnica registrada durante o desenvolvimento:** no script `Ger-auto-1.sql`, os nomes das tabelas foram criados com inicial maiúscula (`Clientes`, `Veiculos`, `Servicos_pecas`, `Atendimentos`), enquanto alguns comandos `GRANT` usaram letras minúsculas. Em ambientes sensíveis a caixa alta/baixa no nome de tabelas, padronizar a grafia evita erros de tabela não encontrada.
-
 ## 4. Controles de Acesso, Papéis e Testes Realizados
 
 Foram criados **4 usuários** no banco `GerAutoTech` com senhas próprias e permissões distintas:
@@ -142,5 +140,3 @@ Foram criados **4 usuários** no banco `GerAutoTech` com senhas próprias e perm
 * **SGBD Relacional (MySQL):** utilizado para criação do banco `GerAutoTech`, definição de tabelas, chaves primárias/estrangeiras, restrições `UNIQUE`, gerenciamento de usuários (`CREATE USER`, `GRANT`) e execução dos testes de DML (`SELECT`, `INSERT`, `UPDATE`, `DELETE`).
 
 * **Cliente / Ambiente SQL:** utilizado para executar os scripts (`.sql`), inspecionar usuários (`mysql.user`, `USER()`) e validar mensagens de erro e sucesso.
-
-* **Editor de Scripts SQL (`Ger-auto-1.sql`):** utilizado para versionar e organizar a estrutura das tabelas, relacionamentos e comandos de permissão do projeto.
