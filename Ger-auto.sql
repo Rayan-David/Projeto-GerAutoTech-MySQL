@@ -48,13 +48,13 @@ SELECT user, host FROM mysql.user;
 SELECT USER();
 
 -- Criando usuarios
-CREATE USER '2F7DYrA7WyUrNXo.gerente'@'%' IDENTIFIED BY '123456';
+CREATE USER '2F7DYrA7WyUrNXo.gerente'@'%' IDENTIFIED BY '';
 
-CREATE USER '2F7DYrA7WyUrNXo.atendente'@'%' IDENTIFIED BY 'Aten@Auto01';
+CREATE USER '2F7DYrA7WyUrNXo.atendente'@'%' IDENTIFIED BY '';
 
-CREATE USER '2F7DYrA7WyUrNXo.mecanico'@'%' IDENTIFIED BY 'MecAuto01';
+CREATE USER '2F7DYrA7WyUrNXo.mecanico'@'%' IDENTIFIED BY '';
 
-CREATE USER '2F7DYrA7WyUrNXo.contador'@'%' IDENTIFIED BY 'Cont@Auto01';
+CREATE USER '2F7DYrA7WyUrNXo.contador'@'%' IDENTIFIED BY '';
 
 -- Permissões 
 GRANT ALL PRIVILEGES ON GerAutoTech.* TO '2F7DYrA7WyUrNXo.gerente'@'%';
@@ -70,9 +70,3 @@ GRANT SELECT ON GerAutoTech.servicos_pecas TO '2F7DYrA7WyUrNXo.mecanico'@'%';
 GRANT UPDATE ON GerAutoTech.atendimentos TO '2F7DYrA7WyUrNXo.mecanico'@'%';
 
 GRANT SELECT ON GerAutoTech.* TO '2F7DYrA7WyUrNXo.contador'@'%';
-
-
-
-
-
-GRANT ALL PRIVILEGES ON GerAutoTech.* TO '2F7DYrA7WyUrNXo.gerente'@'%';
